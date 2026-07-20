@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Data Penumpang &mdash; LRT Sumsel</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="util-bar">
+  <div class="util-inner">
+    <div class="util-left">
+      <div class="util-logos">
+        <div class="chip"><img src="assets/images/logo/logo-dishub-sumsel.png" alt="Logo Dinas Perhubungan Provinsi Sumatera Selatan"></div>
+        <div class="chip"><img src="assets/images/logo/lambang-sumsel.png" alt="Lambang Provinsi Sumatera Selatan"></div>
+        <div class="chip"><img src="assets/images/logo/logo-kemenhub.png" alt="Logo Kementerian Perhubungan Republik Indonesia"></div>
+      </div>
+      <span class="full">Dinas Perhubungan Provinsi Sumatera Selatan</span>
+    </div>
+    <div class="util-right">
+      <span id="clockDate">Kamis, 16 Jul 2026</span>
+      <span class="dot-sep">&middot;</span>
+      <span id="clockTime">00:00:00 WIB</span>
+    </div>
+  </div>
+</div>
+
+<div class="logo-bar">
+  <div class="logo-bar-inner">
+    <img class="logo-img" src="assets/images/logo/logo-dishub-sumsel.png" alt="Logo Dinas Perhubungan Provinsi Sumatera Selatan">
+    <div class="divider"></div>
+    <div class="brand-text">
+      <p class="eyebrow">Dinas Perhubungan &middot; Provinsi Sumatera Selatan</p>
+      <h1>Portal Data Penumpang LRT Sumsel</h1>
+    </div>
+  </div>
+</div>
+
+<div class="hero-banner">
+  <img src="assets/images/hero/hero-lrt-ampera.jpg" alt="LRT Sumsel melintas di atas Jembatan Ampera, Palembang">
+  <div class="hero-banner-content">
+    <p class="eyebrow">LRT Sumatera Selatan</p>
+    <h2>Menghubungkan Bandara SMB II hingga Jakabaring, melintasi jantung Kota Palembang.</h2>
+  </div>
+  <div class="hero-caption">Bidang Perkeretaapian dan Pengembangan</div>
+</div>
+
+<div class="hero">
+  <p class="lede">Cari dan bandingkan jumlah penumpang LRT Sumsel per stasiun dan per periode, dari data rekapitulasi tiket tahun 2024 hingga 2026.</p>
+</div>
+
+<div class="route-strip">
+  <svg viewBox="0 0 1000 34" preserveAspectRatio="none">
+    <line x1="10" y1="17" x2="990" y2="17" stroke="#C9D6E6" stroke-width="2"/>
+    <g id="routeDots"></g>
+  </svg>
+</div>
+
+<div class="wrap">
+
+  <!-- SEARCH PANEL -->
+  <div class="panel">
+    <h2>Cari Data</h2>
+
+    <div class="field">
+      <label for="tahun">Tahun</label>
+      <select id="tahun"></select>
+    </div>
+
+    <div class="field">
+      <label for="bulan">Bulan</label>
+      <select id="bulan"></select>
+    </div>
+
+    <div class="field">
+      <label for="stasiun">Stasiun</label>
+      <select id="stasiun"></select>
+    </div>
+
+    <button class="btn" id="btnCari">Tampilkan Data</button>
+
+    <p class="hint" id="hintBox">Pilih tahun, bulan, dan stasiun, lalu tekan &ldquo;Tampilkan Data&rdquo; untuk melihat jumlah penumpang beserta tren bulanannya.</p>
+  </div>
+
+  <!-- RESULT PANEL -->
+  <div class="panel" id="resultPanel">
+    <div class="empty" id="emptyState">
+      <div class="mark2">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#0F4C81" stroke-width="1.7"/><path d="M20 20l-4.3-4.3" stroke="#0F4C81" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </div>
+      <p>Belum ada data yang ditampilkan.<br>Gunakan panel pencarian di sebelah kiri.</p>
+    </div>
+
+    <div id="resultContent" style="display:none;"></div>
+  </div>
+
+</div>
+
+<!-- ================= FOOTER (gaya Dishub) ================= -->
+<footer class="site-footer">
+  <div class="footer-accent"></div>
+  <div class="footer-main">
+    <div class="footer-inner">
+
+      <div class="footer-col footer-brand">
+        <div class="footer-logo-row">
+          <img src="assets/images/logo/logo-dishub-sumsel.png" alt="Logo Dinas Perhubungan Provinsi Sumatera Selatan">
+        </div>
+        <p class="footer-desc">Portal data penumpang LRT Sumsel dikelola sebagai bagian dari keterbukaan informasi publik Dinas Perhubungan Provinsi Sumatera Selatan.</p>
+        <div class="footer-badges">
+          <img src="assets/images/logo/lambang-sumsel.png" alt="Lambang Provinsi Sumatera Selatan">
+          <img src="assets/images/logo/logo-kemenhub.png" alt="Logo Kementerian Perhubungan Republik Indonesia">
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Tautan</h3>
+        <ul class="footer-links">
+          <li><a href="#">Beranda</a></li>
+          <li><a href="#">Profil</a></li>
+          <li><a href="#">Layanan</a></li>
+          <li><a href="#">Regulasi</a></li>
+          <li><a href="#">PPID</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Kontak Kami</h3>
+        <ul class="footer-contact">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span>Jl. Kapten A. Rivai No. 51, Palembang, Sumsel</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 5h16v14H4z" stroke="currentColor" stroke-width="1.6"/><path d="m4 6 8 7 8-7" stroke="currentColor" stroke-width="1.6"/></svg>
+            <span>dishub@sumselprov.go.id</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.7 21 3 13.3 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1.1l-2.3 2.1Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span>(0711) 352005 &ndash; 363125</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Jam Layanan</h3>
+        <ul class="footer-contact">
+          <li><span>Senin &ndash; Kamis</span><b>08.00 &ndash; 16.00 WIB</b></li>
+          <li><span>Jumat</span><b>08.00 &ndash; 16.30 WIB</b></li>
+          <li><span>Sabtu &ndash; Minggu</span><b>Tutup</b></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <p>&copy; <span id="footerYear">2026</span> Dinas Perhubungan Provinsi Sumatera Selatan. Seluruh hak cipta dilindungi.</p>
+      <p class="footer-source">Sumber data: Rekap Tiket Penumpang LRT Sumsel 2024&ndash;2026</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
